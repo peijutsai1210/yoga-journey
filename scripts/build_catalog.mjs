@@ -7,7 +7,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 
-const ROOT = '/home/antigravity/yoga-journey';
+const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const POSES_DIR = path.join(ROOT, 'assets', 'poses');
 
 export const CATEGORIES = [
@@ -1160,6 +1160,12 @@ const existingWebp = new Set(
     : []
 );
 
+const externalNotesPath = path.join(ROOT, 'data', 'render_audit_notes.json');
+const externalAuditNotes = fs.existsSync(externalNotesPath)
+  ? JSON.parse(fs.readFileSync(externalNotesPath, 'utf8'))
+  : {};
+const ALL_AUDIT_NOTES = { ...VERIFIED_AUDIT_NOTES, ...externalAuditNotes };
+
 const angleLabels = {
   front: '正面視角',
   side: '側面視角',
@@ -1176,7 +1182,7 @@ const asanas = RAW_POSES.map((row, idx) => {
   const image = hasRender ? `./assets/poses/${slug}.webp` : null;
   const imageStatus = hasRender ? 'ai_checked' : 'pending';
   const imageAuditNote = hasRender
-    ? (VERIFIED_AUDIT_NOTES[slug] || '已視覺初審：比例與關節位置合理，建議練習者可依個人流派覆核確認。')
+    ? (ALL_AUDIT_NOTES[slug] || '已視覺初審：比例與關節位置合理，建議練習者可依個人流派覆核確認。')
     : `尚無經過核對之視覺渲染圖（建議構圖：${angleLabels[imageAngle] || '斜側面視角'}，全身清晰入鏡，統一低飽和鼠尾草綠瑜伽服與暖象牙白背景）。`;
 
   const renderPrompt = `Use the exact same East Asian woman, hairstyle (low bun), muted matte sage-green sports bra and high-waisted leggings, warm sand-beige yoga mat, soft natural studio lighting, and clean solid warm ivory background (#F7F5EF) as the reference image. Show her performing Yoga ${enName} (${sanskritName}) in a clear ${imageAngle.replace('_', ' ')} view. Full body completely visible on the mat, anatomically accurate human proportions, natural joint alignment, exactly two arms and two legs, calm serene expression. Strictly no text, no labels, no watermark, no background clutter.`;
