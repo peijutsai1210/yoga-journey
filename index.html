@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Yoga Journey — Personal Yoga Growth Map｜Kiki OS 個人瑜伽成長地圖</title>
+  <meta name="description" content="Kiki OS 個人瑜伽成長追蹤系統：視覺化瑜伽體式圖鑑、個人能力地圖、身體覺察地圖、極簡練習日誌、日曆熱力圖、精進清單與成長時間軸。" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36'%3E%3Crect width='36' height='36' rx='10' fill='%23405B4D'/%3E%3Cpath d='M18 8c-2.2 4.8-7 7.6-7 12.2a7 7 0 0 0 14 0C25 15.6 20.2 12.8 18 8z' fill='none' stroke='%23F7F5EF' stroke-width='1.8'/%3E%3Ccircle cx='18' cy='21' r='2.2' fill='%23C7B69A'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+TC:wght@400;500;600;700&family=Noto+Serif+TC:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div id="sidebar-backdrop" class="sidebar-backdrop" aria-hidden="true"></div>
+
+    <!-- Kiki OS Unified Sidebar Navigation -->
+    <aside id="sidebar" class="sidebar" aria-label="瑜伽系統主導覽">
+      <div class="sidebar-brand">
+        <a id="kiki-back-link" class="kiki-back-link" href="https://peijutsai1210.github.io/life-blueprint/" target="_blank" rel="noopener">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="19" y1="12" x2="5" y2="12"/><polyline points="12 19 5 12 12 5"/></svg>
+          <span>返回 Kiki OS</span>
+        </a>
+        <div class="brand-eyebrow">Kiki OS · Wellness Atlas</div>
+        <div class="brand-title">Yoga Journey</div>
+        <div class="brand-sub">Personal Yoga Growth Map</div>
+      </div>
+
+      <div class="sidebar-cta-wrap">
+        <button id="sidebar-quick-log-btn" type="button" class="btn-sidebar-log" data-action="open-quick-log">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          <span>新增今日瑜伽紀錄</span>
+        </button>
+      </div>
+
+      <nav id="sidebar-nav" class="sidebar-nav" aria-label="功能選單"></nav>
+
+      <div class="sidebar-footer">
+        <div id="sidebar-sync-pill" class="sync-pill" data-action="nav" data-view="settings" role="button" tabindex="0"></div>
+        <div class="sidebar-note">
+          所有練習日誌、身體感受與私人照片僅存於本機 IndexedDB 與您的私人 Supabase（RLS），絕不公開。
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Viewport -->
+    <div class="main-area">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button id="btn-mobile-menu" type="button" class="mobile-menu-btn" aria-label="開啟導覽選單">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+          </button>
+          <div class="topbar-title-wrap">
+            <div id="topbar-crumb" class="topbar-crumb">KIKI OS · YOGA JOURNEY</div>
+            <h1 id="topbar-title" class="topbar-page-title">Overview｜瑜伽總覽</h1>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button id="topbar-library-btn" type="button" class="btn btn-outline btn-sm hide-xs" data-action="nav" data-view="library">
+            瀏覽體式圖鑑
+          </button>
+          <button id="topbar-quick-log-btn" type="button" class="btn btn-primary btn-sm" data-action="open-quick-log">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            <span>新增今日紀錄</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="page-content" class="page-content" role="main"></main>
+    </div>
+
+    <!-- Mobile Bottom Navigation -->
+    <nav id="mobile-bottom-nav" class="mobile-bottom-nav" aria-label="行動快速導覽">
+      <button type="button" class="mbn-item" data-action="nav" data-view="overview" data-mbn="overview">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+        <span>總覽</span>
+      </button>
+      <button type="button" class="mbn-item" data-action="nav" data-view="library" data-mbn="library">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+        <span>圖鑑</span>
+      </button>
+      <button type="button" class="mbn-item mbn-primary" data-action="open-quick-log" aria-label="新增今日瑜伽紀錄">
+        <span class="mbn-plus">＋</span>
+        <span>紀錄</span>
+      </button>
+      <button type="button" class="mbn-item" data-action="nav" data-view="journal" data-mbn="journal">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+        <span>日誌</span>
+      </button>
+      <button type="button" class="mbn-item" data-action="nav" data-view="atlas" data-mbn="atlas">
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 0 18"/><path d="M3 12h18"/></svg>
+        <span>能力</span>
+      </button>
+    </nav>
+  </div>
+
+  <!-- Global Modal Root & Drawer Root -->
+  <div id="modal-root" class="modal-root" aria-hidden="true"></div>
+  <input id="global-restore-input" type="file" accept=".json,application/json" style="display:none" />
+  <input id="global-ics-input" type="file" accept=".ics,text/calendar" style="display:none" />
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
