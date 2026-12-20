@@ -510,10 +510,10 @@
       ],
       "instructions": "從戰士二式維持下半身穩定不動，吸氣將前側手臂如畫弧線般向上向後延伸，後方手輕搭後腿不壓重，感受前側肋骨均勻拉開。",
       "cautions": "避免直接折擠腰椎或壓迫後側膝蓋；以向上延展帶動溫和側彎而非純粹向後倒。",
-      "image": null,
-      "imageStatus": "pending",
+      "image": "./assets/poses/viparita-virabhadrasana.webp",
+      "imageStatus": "ai_checked",
       "imageAngle": "front",
-      "imageAuditNote": "尚無經過核對之視覺渲染圖（建議構圖：正面視角，全身清晰入鏡，統一低飽和鼠尾草綠瑜伽服與暖象牙白背景）。",
+      "imageAuditNote": "已視覺初審：正面視角維持戰士二式穩固下肢、前臂向上向後劃弧延展側腰、後手輕搭後腿不壓膝，放大複檢雙手掌向與雙足五趾皆自然正確。",
       "renderPrompt": "Use the exact same East Asian woman, hairstyle (low bun), muted matte sage-green sports bra and high-waisted leggings, warm sand-beige yoga mat, soft natural studio lighting, and clean solid warm ivory background (#F7F5EF) as the reference image. Show her performing Yoga Reverse Warrior (Viparīta Vīrabhadrāsana) in a clear front view. Full body completely visible on the mat, anatomically accurate human proportions, natural joint alignment, exactly two arms and two legs, calm serene expression. Strictly no text, no labels, no watermark, no background clutter.",
       "isCustom": false
     },
