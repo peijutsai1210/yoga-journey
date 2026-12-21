@@ -927,10 +927,10 @@
       ],
       "instructions": "寬站姿下將重心移向一側並深蹲屈膝，另一條腿完全伸直且腳尖勾起朝上；保持胸口舒展延展大腿內側與後側。",
       "cautions": "膝關節或腳踝緊繃時停留在較高的側弓步角度即可，切勿硬壓深蹲。",
-      "image": null,
-      "imageStatus": "pending",
+      "image": "./assets/poses/skandasana.webp",
+      "imageStatus": "ai_checked",
       "imageAngle": "front",
-      "imageAuditNote": "尚無經過核對之視覺渲染圖（建議構圖：正面視角，全身清晰入鏡，統一低飽和鼠尾草綠瑜伽服與暖象牙白背景）。",
+      "imageAuditNote": "已視覺初審：正面視角單側深蹲屈膝腳掌踩實、另一腿向側完全伸直腳跟落地並勾起腳趾、胸口端正且雙手於胸前合十，放大複檢手足構造均自然正確。",
       "renderPrompt": "Use the exact same East Asian woman, hairstyle (low bun), muted matte sage-green sports bra and high-waisted leggings, warm sand-beige yoga mat, soft natural studio lighting, and clean solid warm ivory background (#F7F5EF) as the reference image. Show her performing Yoga Side Lunge (Skandāsana) in a clear front view. Full body completely visible on the mat, anatomically accurate human proportions, natural joint alignment, exactly two arms and two legs, calm serene expression. Strictly no text, no labels, no watermark, no background clutter.",
       "isCustom": false
     },
