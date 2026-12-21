@@ -886,10 +886,10 @@
       ],
       "instructions": "雙腳寬距站立、腳尖外轉約 45 度；吐氣屈膝下蹲並讓膝蓋對準腳趾方向展開，尾骨微沉、脊椎保持直立。",
       "cautions": "注意雙膝不可往內塌陷；依髖關節外旋活動度微調腳尖角度與下蹲高度。",
-      "image": null,
-      "imageStatus": "pending",
+      "image": "./assets/poses/utkata-konasana.webp",
+      "imageStatus": "ai_checked",
       "imageAngle": "front",
-      "imageAuditNote": "尚無經過核對之視覺渲染圖（建議構圖：正面視角，全身清晰入鏡，統一低飽和鼠尾草綠瑜伽服與暖象牙白背景）。",
+      "imageAuditNote": "已視覺初審：正面對稱寬距深蹲、雙腳外轉且雙膝對準腳趾方向展開、脊椎端正直立與雙臂 90 度仙人掌手掌心朝前，放大複檢雙手五指與雙足構造皆自然精準。",
       "renderPrompt": "Use the exact same East Asian woman, hairstyle (low bun), muted matte sage-green sports bra and high-waisted leggings, warm sand-beige yoga mat, soft natural studio lighting, and clean solid warm ivory background (#F7F5EF) as the reference image. Show her performing Yoga Goddess Pose (Utkaṭa Koṇāsana) in a clear front view. Full body completely visible on the mat, anatomically accurate human proportions, natural joint alignment, exactly two arms and two legs, calm serene expression. Strictly no text, no labels, no watermark, no background clutter.",
       "isCustom": false
     },
